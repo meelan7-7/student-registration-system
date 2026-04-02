@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration System</title>
+    <link rel="stylesheet" href="styles.css">
+   
+</head>
+
+<body>
+
+<header>
+    <h1>🎓 Student Registration System</h1>
+    <p>
+        Seamlessly register students, manage records, and update information in real-time —
+        all in one elegant interface.
+    </p>
+</header>
+
+<main class="container">
+
+    <section class="form-section">
+        <h2>Register Student</h2>
+        <form id="studentForm">
+
+            <label>Student Name</label>
+            <input type="text" id="name" placeholder="Enter name" required>
+
+            <label>Student ID</label>
+            <input type="text" id="studentId" placeholder="Enter ID" required>
+
+            <label>Email</label>
+            <input type="email" id="email" placeholder="Enter email" required>
+
+            <label>Contact Number</label>
+            <input type="text" id="contact" placeholder="Enter contact" required>
+
+            <label>Class</label>
+            <input type="text" id="class" placeholder="Enter class" required>
+
+            <label>Address</label>
+            <input type="text" id="address" placeholder="Enter address" required>
+
+            <button type="submit">➕ Add Student</button>
+        </form>
+    </section>
+
+    <section class="display-section">
+        <h2>Registered Students</h2>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>ID</th>
+                        <th>Email</th>
+                        <th>Contact</th>
+                        <th>Class</th>
+                        <th>Address</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="studentTable"></tbody>
+            </table>
+        </div>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
